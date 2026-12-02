@@ -1881,7 +1881,8 @@ class Table(DeactivableMixin, ModelSQL, ModelView):
                 while done < len(processes):
                     checker.check()
                     self._check_model_worker_processes(processes)
-                    logger.info(f'Calculated {self.model.name}: '
+                    logger.info(f'Calculated {self.model.name} '
+                        f'(id: {self.id}): '
                         f'{inserted}/{count} (inserted/count) records '
                         f'in {checker.elapsed} seconds.')
                     try:
