@@ -104,6 +104,8 @@ FUNCTIONS = {
     'len': len,
     'sorted': sorted,
     'set': set,
+    'iter': iter,
+    'next': next,
     'list': list,
     'sum': sum,
     'min': min,
