@@ -1471,7 +1471,7 @@ msgstr "Dimensión de fila pivotante de Babi"
 
 msgctxt "model:babi.table,string:"
 msgid "Babi Table"
-msgstr "Mesa de bebé"
+msgstr "Mesa Babi"
 
 msgctxt "model:babi.table-babi.table.tag,string:"
 msgid "Babi Table - Babi Table Tag"
