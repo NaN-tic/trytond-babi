@@ -43,7 +43,7 @@ COLLAPSE_ALL = raw('<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBo
 DOWNLOAD = raw('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" /></svg>')
 ROWS_ICON = raw('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" transform="rotate(90)"><path stroke-linecap="round" stroke-linejoin="round" d="M9 4.5v15m6-15v15m-10.875 0h15.75c.621 0 1.125-.504 1.125-1.125V5.625c0-.621-.504-1.125-1.125-1.125H4.125C3.504 4.5 3 5.004 3 5.625v12.75c0 .621.504 1.125 1.125 1.125Z" /></svg>')
 COLUMNS_ICON = raw('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 4.5v15m6-15v15m-10.875 0h15.75c.621 0 1.125-.504 1.125-1.125V5.625c0-.621-.504-1.125-1.125-1.125H4.125C3.504 4.5 3 5.004 3 5.625v12.75c0 .621.504 1.125 1.125 1.125Z" /></svg>')
-PROPERTY_ICON = raw('<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-760v560h240v-560H160ZM80-120v-720h720v160h-80v-80H480v560h240v-80h80v160H80Zm400-360Zm-80 0h80-80Zm0 0Zm320 120v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Z"/></svg>')
+PROPERTY_ICON = raw('<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M160-760v560h240v-560H160ZM80-120v-720h720v160h-80v-80H480v560h240v-80h80v160H80Zm400-360Zm-80 0h80-80Zm0 0Zm320 120v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Z"/></svg>')
 MEASURE_ICON = raw('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0 1 12 15a9.065 9.065 0 0 0-6.23-.693L5 14.5m14.8.8 1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0 1 12 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg>')
 ADD_ICON = raw('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>')
 REMOVE_ICON = raw('<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14" /></svg>')
@@ -245,6 +245,88 @@ class Site(metaclass=PoolMeta):
 ###############################################################################
 #################################### SITE #####################################
 ###############################################################################
+PIVOT_STYLE = """
+html[data-theme=dark] {
+    color-scheme: dark;
+    background: #17191c;
+}
+[data-theme=dark] #main,
+[data-theme=dark] #main .bg-white {
+    background-color: #1e2125;
+    color: #e6e9ed;
+}
+[data-theme=dark] #main :is(.text-black, .text-slate-900, .text-gray-900,
+        .text-gray-700, .text-gray-600) { color: #e6e9ed; }
+[data-theme=dark] #main :is(.text-gray-400, .text-gray-500) { color: #b4bdc9; }
+[data-theme=dark] #main .text-gray-300 { color: #86909d; }
+[data-theme=dark] #main :is(.text-blue-600, .text-indigo-600, .text-indigo-700,
+        summary:hover, a:hover) { color: #9acaff; }
+[data-theme=dark] #main :is(input:not([type=checkbox]), select, option) {
+    background: #14171b;
+    color: #edf2f7;
+}
+[data-theme=dark] #main :is(.ring-gray-300, .border-gray-200, .border-gray-300,
+        .border-black, .divide-y > *, .divide-y) {
+    border-color: #454d58;
+    --tw-ring-color: #536171;
+}
+[data-theme=dark] #main .bg-gray-900 { background-color: #414c5b; }
+[data-theme=dark] #main .bg-blue-50 { background-color: #242d38; }
+[data-theme=dark] #main .bg-blue-200 { background-color: #254466; }
+[data-theme=dark] #main .bg-blue-300 { background-color: #30557b; }
+[data-theme=dark] #main :is(.bg-indigo-50, .bg-gray-100, .bg-gray-50,
+        #pivot_table tr:hover, a:hover, button.bg-white:hover) {
+    background-color: #334459;
+}
+[data-theme=dark] #sidebar .bg-gradient-to-r { background: none; }
+
+#pivot_table { display: block; min-width: 0; }
+#pivot_table table { min-width: 100%; }
+#pivot_table .pivot-scroll { overflow: auto; }
+#main .pivot-content { min-width: 0; }
+#main .pivot-layout, #sidebar { height: 100dvh; }
+@media (max-width: 1023px) {
+    #main .pivot-layout { gap: 0; }
+    #sidebar { width: 100%; max-width: none; resize: none; }
+    #sidebar:not(.hidden) + .pivot-content { display: none; }
+    #main .pivot-content { margin: 0; overflow-x: hidden; overflow-wrap: anywhere; }
+    #main .pivot-toolbar { display: flex; flex-wrap: wrap; padding: .5rem; gap: .5rem; }
+    #main .pivot-toolbar > div { flex-wrap: wrap; min-width: 0; padding: 0; }
+    #main #toggle_sidebar { flex-shrink: 0; }
+    #main .pivot-actions { flex-wrap: wrap; height: auto; gap: .375rem; }
+    #main .pivot-actions > *, #main #compute_form button { min-height: 2.5rem; }
+    #main .pivot-actions > a, #main #pivot_table a[title],
+    #main #toggle_sidebar, #sidebar button { width: 2.5rem; height: 2.5rem; }
+    #main :is(select, input:not([type=checkbox])) {
+        font-size: 1rem; min-height: 2.5rem; min-width: 0; max-width: 100%;
+    }
+    #main form:has(select[name=pivot]) { width: 100%; height: auto; }
+    #main select[name=pivot] { flex: 1; }
+    #main [role=dialog] form { width: 100%; min-width: 0; }
+    #main summary { padding-block: .625rem; }
+    #main .pivot-fields {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+        padding: 0;
+    }
+    #main .pivot-fields > div { grid-column: auto; min-width: 0; }
+    #main .pivot-fields .overflow-x-auto, #main .pivot-results { margin: 0; }
+    #main .pivot-fields .inline-block { padding-inline: 0; }
+    #main .pivot-fields :is(th, td) { padding: .125rem; white-space: normal; }
+    #main .pivot-fields :is(th, td) a {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 2.5rem; height: 2.5rem;
+    }
+    #main #pivot_table { margin: 0; padding: .5rem; }
+    #main #pivot_table td { padding: .5rem; }
+    #main #pivot_table td:first-child {
+        position: sticky; left: 0; background-color: inherit;
+        max-width: 42vw; white-space: normal !important;
+    }
+    #main #pivot_table td a { display: block; padding-block: .25rem; }
+}
+"""
+
+
 class Layout(Component):
     'Layout'
     __name__ = 'www.layout.pivot'
@@ -276,7 +358,24 @@ class Layout(Component):
                     meta(name='canonical', href=f'{site.url} {site.canonical}')
                 if site.author:
                     meta(name='author', content=site.author)
+                transaction = Transaction()
+                html_layout['data-theme-key'] = (
+                    f'cassini.theme:{transaction.database.name}:{transaction.user}')
+                script(raw('''(function () {
+                    const root = document.documentElement;
+                    const system = matchMedia('(prefers-color-scheme: dark)');
+                    function applyTheme() {
+                        let theme;
+                        try { theme = localStorage.getItem(root.dataset.themeKey); } catch {}
+                        root.dataset.theme = ['light', 'dark'].includes(theme)
+                            ? theme : (system.matches ? 'dark' : 'light');
+                    }
+                    applyTheme();
+                    system.addEventListener('change', applyTheme);
+                    window.addEventListener('storage', applyTheme);
+                })();'''))
                 comment('CSS')
+                style(raw(PIVOT_STYLE))
                 style('.loading-indicator{visibility: hidden;}'
                     '.htmx-request .loading-indicator{visibility: visible; transition: opacity 200ms ease-in;}'
                     '.htmx-request.loading-indicator{visibility: visible; transition: opacity 200ms ease-in;}')
@@ -409,7 +508,7 @@ class Index(IndexMixin, Endpoint):
             toggle_sidebar_classes = "hidden " + toggle_sidebar_classes
 
         with main() as index_section:
-            with div(cls="flex h-screen gap-2 bg-white"):
+            with div(cls="pivot-layout flex h-screen gap-2 bg-white"):
                 with div(cls=sidebar_classes,
                         id="sidebar"):
                     with button(type="button",
@@ -460,8 +559,8 @@ class Index(IndexMixin, Endpoint):
                     PivotSidebarTables(table_name=self.table_name,
                         table_properties=self.table_properties)
 
-                with div(cls="flex-1 overflow-auto m-2 rounded-lg bg-white"):
-                    with div(cls="bg-white px-4 py-3 sm:px-6 grid grid-cols-4"):
+                with div(cls="pivot-content flex-1 overflow-auto m-2 rounded-lg bg-white"):
+                    with div(cls="pivot-toolbar bg-white px-4 py-3 sm:px-6 grid grid-cols-4"):
                         with div(cls="col-span-2 flex items-center gap-2"):
                             with button(type="button",
                                     id="toggle_sidebar",
@@ -492,7 +591,7 @@ class Index(IndexMixin, Endpoint):
                             # Use a smaller text
                             span(timestamp, cls="text-sm text-gray-500 ml-2")
                         with div(cls="col-span-2 flex items-center justify-end pr-1"):
-                            with div(cls="inline-flex h-7 items-stretch gap-2"):
+                            with div(cls="pivot-actions inline-flex h-7 items-stretch gap-2"):
                                 with form(id="compute_form",
                                         action=PivotCompute.url(table_name=self.table_name,
                                             table_properties=self.table_properties),
@@ -653,7 +752,7 @@ class Index(IndexMixin, Endpoint):
                                                 button(_('Save Configuration'),
                                                     type="submit",
                                                     cls="inline-flex items-center rounded-md bg-gray-900 px-3 py-1.5 text-xs font-semibold text-white hover:bg-gray-800 active:bg-gray-950 active:scale-95 transition")
-                        with div(cls="grid grid-cols-12 px-3 pb-2"):
+                        with div(cls="pivot-fields grid grid-cols-12 px-3 pb-2"):
                             PivotHeaderAxis(table_name=self.table_name, axis='x',
                                 table_properties=self.table_properties)
                             PivotHeaderAxis(table_name=self.table_name, axis='y',
@@ -665,7 +764,7 @@ class Index(IndexMixin, Endpoint):
                             PivotHeaderOrder(table_name=self.table_name,
                                 table_properties=self.table_properties)
                     with div(cls="mt-8 flow-root"):
-                        with div(cls="-mx-4 -my-2 overflow-x-auto sm:-mx-6 lg:-mx-8"):
+                        with div(cls="pivot-results overflow-x-auto"):
                             if show_error == True:
                                 div(cls="text-center").add(p(_('You need to select at least one measure and one row or one column to show the table.'), cls="mt-1 text-sm text-gray-500"))
                             else:
@@ -1830,11 +1929,10 @@ class PivotTable(Endpoint):
         loading_spinner_.add(p(_('Loading ...'), cls="text-white"))
         loading_div.add(loading_spinner_)
 
-        pivot_div = div(id='pivot_table', cls=("inline-block min-w-full py-2 align-middle "
-            "sm:px-6 lg:px-8 relative my-2"))
+        pivot_div = div(id='pivot_table', cls="relative py-2 my-2")
         pivot_div.add(loading_div)
         pivot_div.add(controls)
-        table_container = div(cls="shadow-md rounded-lg overflow-hidden border border-gray-200")
+        table_container = div(cls="pivot-scroll shadow-md rounded-lg border border-gray-200")
         table_container.add(pivot_table)
         pivot_div.add(table_container)
         return pivot_div

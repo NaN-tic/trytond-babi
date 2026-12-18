@@ -625,6 +625,26 @@ class TestPivot(WebTestCase):
             expect(page.locator("body")).not_to_contain_text(
                 "Internal Server Error")
 
+            page.set_viewport_size({'width': 360, 'height': 720})
+            page.emulate_media(color_scheme='dark')
+            expect(page.locator('html')).to_have_attribute('data-theme', 'dark')
+            expect(page.locator('#pivot_table td').first).to_have_css(
+                'color', 'rgb(230, 233, 237)')
+            content = page.locator('.pivot-content')
+            self.assertTrue(content.evaluate(
+                'el => el.scrollWidth <= el.clientWidth'))
+            page.locator('#toggle_sidebar').click()
+            expect(content).to_be_hidden()
+            page.locator('#sidebar button').first.click()
+            expect(content).to_be_visible()
+            header_x.locator("a[hx-post*='/open_field_selection/x/']").click()
+            dialog = page.locator('#field_selection_x form')
+            expect(dialog).to_be_visible()
+            self.assertTrue(dialog.evaluate(
+                'el => el.scrollWidth <= el.clientWidth'))
+            page.emulate_media(color_scheme='light')
+            expect(page.locator('html')).to_have_attribute('data-theme', 'light')
+
     def test_11_parameterized_table_can_save_configuration(self):
         Table = Model.get('babi.table')
         Pivot = Model.get('babi.pivot')
