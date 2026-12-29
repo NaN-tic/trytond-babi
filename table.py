@@ -3093,6 +3093,19 @@ class Order(sequence_ordered(), ModelSQL, ModelView):
         models = cls._get_elements()
         return [(None, '')] + [(m, get_name(m)) for m in models]
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.order:
+            field = type(self).order
+            parts.append(field.translated().__get__(self, type(self)))
+        if self.pivot:
+            parts.append(self.pivot.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('pivot.rec_name', *clause[1:])]
+
 
 class PivotExcel(Report):
     'Pivot Excel Export'
