@@ -2809,3 +2809,675 @@ msgstr "Crear"
 msgctxt "wizard_button:babi.table.parametrize,start,end:"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt "field:babi.clean_executions.start,date:"
+msgid "Date"
+msgstr "Fecha"
+
+msgctxt "field:babi.dimension,expand:"
+msgid "Expand"
+msgstr "Expandir"
+
+msgctxt "field:babi.dimension,expression:"
+msgid "Expression"
+msgstr "Expresión"
+
+msgctxt "field:babi.dimension,internal_name:"
+msgid "Internal Name"
+msgstr "Nombre interno"
+
+msgctxt "field:babi.dimension,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:babi.dimension,report:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "field:babi.dimension.column,expand:"
+msgid "Expand"
+msgstr "Expandir"
+
+msgctxt "field:babi.dimension.column,expression:"
+msgid "Expression"
+msgstr "Expresión"
+
+msgctxt "field:babi.dimension.column,internal_name:"
+msgid "Internal Name"
+msgstr "Nombre interno"
+
+msgctxt "field:babi.dimension.column,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:babi.dimension.column,report:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "field:babi.internal.measure,aggregate:"
+msgid "Aggregate"
+msgstr "Agregado"
+
+msgctxt "field:babi.internal.measure,decimal_digits:"
+msgid "Decimal Digits"
+msgstr "Dígitos decimales"
+
+msgctxt "field:babi.internal.measure,expand:"
+msgid "Expand"
+msgstr "Expandir"
+
+msgctxt "field:babi.internal.measure,expression:"
+msgid "Expression"
+msgstr "Expresión"
+
+msgctxt "field:babi.internal.measure,internal_name:"
+msgid "Internal Name"
+msgstr "Nombre interno"
+
+msgctxt "field:babi.internal.measure,measure:"
+msgid "Measure"
+msgstr "Medida"
+
+msgctxt "field:babi.internal.measure,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:babi.internal.measure,related_model:"
+msgid "Related Model"
+msgstr "Modelo relacionado"
+
+msgctxt "field:babi.internal.measure,ttype:"
+msgid "Field Type"
+msgstr "Tipo de campo"
+
+msgctxt "field:babi.measure,aggregate:"
+msgid "Aggregate"
+msgstr "Agregado"
+
+msgctxt "field:babi.measure,expand:"
+msgid "Expand"
+msgstr "Expandir"
+
+msgctxt "field:babi.measure,expression:"
+msgid "Expression"
+msgstr "Expresión"
+
+msgctxt "field:babi.measure,internal_name:"
+msgid "Internal Name"
+msgstr "Nombre interno"
+
+msgctxt "field:babi.measure,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:babi.measure,report:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "field:babi.open_chart.start,dimension:"
+msgid "Dimension"
+msgstr "Dimensión"
+
+msgctxt "field:babi.open_chart.start,execution:"
+msgid "Execution"
+msgstr "Ejecución"
+
+msgctxt "field:babi.open_chart.start,measures:"
+msgid "Measures"
+msgstr "Medidas"
+
+msgctxt "field:babi.open_chart.start,report:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "field:babi.open_chart.start,show_legend:"
+msgid "Show Legend"
+msgstr "Mostrar leyenda"
+
+msgctxt "field:babi.order,dimension:"
+msgid "Dimension"
+msgstr "Dimensión"
+
+msgctxt "field:babi.order,measure:"
+msgid "Measure"
+msgstr "Medida"
+
+msgctxt "field:babi.order,order:"
+msgid "Order"
+msgstr "Orden"
+
+msgctxt "field:babi.order,report:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "field:babi.report,babi_raise_user_error:"
+msgid "Raise User Error"
+msgstr "Mostrar el error al usuario"
+
+msgctxt "field:babi.report,crons:"
+msgid "Schedulers"
+msgstr "Tareas planificadas"
+
+msgctxt "field:babi.report,dimensions:"
+msgid "Dimensions"
+msgstr "Dimensiones"
+
+msgctxt "field:babi.report,email:"
+msgid "E-mail"
+msgstr "Correo electrónico"
+
+msgctxt "field:babi.report,filter:"
+msgid "Filter"
+msgstr "Filtro"
+
+msgctxt "field:babi.report,groups:"
+msgid "Groups"
+msgstr "Grupos"
+
+msgctxt "field:babi.report,internal_name:"
+msgid "Internal Name"
+msgstr "Nombre interno"
+
+msgctxt "field:babi.report,measures:"
+msgid "Measures"
+msgstr "Medidas"
+
+msgctxt "field:babi.report,menus:"
+msgid "Menus"
+msgstr "Menús"
+
+msgctxt "field:babi.report,model:"
+msgid "Model"
+msgstr "Modelo"
+
+msgctxt "field:babi.report,model_name:"
+msgid "Model Name"
+msgstr "Nombre del modelo"
+
+msgctxt "field:babi.report,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:babi.report,order:"
+msgid "Order"
+msgstr "Orden"
+
+msgctxt "field:babi.report,report_cell_level:"
+msgid "Cell Level"
+msgstr "Nivel de la celda"
+
+msgctxt "field:babi.report,timeout:"
+msgid "Timeout"
+msgstr "Tiempo de espera"
+
+msgctxt "field:babi.report,to:"
+msgid "To"
+msgstr "Hasta"
+
+msgctxt "field:babi.report-res.group,group:"
+msgid "Group"
+msgstr "Grupo"
+
+msgctxt "field:babi.report-res.group,report:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "field:babi.report.execution,babi_model:"
+msgid "BI Model"
+msgstr "Modelo de BI"
+
+msgctxt "field:babi.report.execution,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:babi.report.execution,filtered:"
+msgid "Filtered"
+msgstr "Filtros"
+
+msgctxt "field:babi.report.execution,internal_name:"
+msgid "Internal Name"
+msgstr "Nombre interno"
+
+msgctxt "field:babi.report.execution,report:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "field:babi.report.execution,state:"
+msgid "State"
+msgstr "Estado"
+
+msgctxt "field:babi.report.execution,timeout:"
+msgid "Timeout"
+msgstr "Tiempo de espera"
+
+msgctxt "field:babi.report.execution.open.select,execution:"
+msgid "Execution"
+msgstr "Ejecución"
+
+msgctxt "field:babi.report.execution.open.select,report:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "field:babi.table,url:"
+msgid "URL"
+msgstr "URL"
+
+msgctxt "field:babi.voyager.open_session,expiration_date:"
+msgid "Expiration Date"
+msgstr "Fecha de caducidad"
+
+msgctxt "field:babi.voyager.open_session,token:"
+msgid "Token"
+msgstr "Token"
+
+msgctxt "field:babi.voyager.open_session,user:"
+msgid "User"
+msgstr "Usuario"
+
+msgctxt "field:www.pivot_header,field:"
+msgid "Field"
+msgstr "Campo"
+
+msgctxt "field:www.pivot_header,header:"
+msgid "Header"
+msgstr "Encabezamiento"
+
+msgctxt "field:www.pivot_header,level_action:"
+msgid "Level Action"
+msgstr "Nivel de la acción"
+
+msgctxt "field:www.pivot_header,table_name:"
+msgid "Table Name"
+msgstr "Nombre de la tabla"
+
+msgctxt "field:www.pivot_header,table_properties:"
+msgid "Table Properties"
+msgstr "Propiedades de la tabla"
+
+msgctxt "field:www.pivot_header.selection,field:"
+msgid "Field"
+msgstr "Campo"
+
+msgctxt "help:babi.dashboard.item,colspan:"
+msgid ""
+"Number of columns to occupy in the dashboard. The default is 1, the maximum "
+"4."
+msgstr ""
+"Número de columnas para ocupar en el panel de control. El valor "
+"predeterminado es 1, el máximo 4."
+
+msgctxt "help:babi.dashboard.item,height:"
+msgid "In pixels. The default is 450px"
+msgstr "En píxeles, el valor predeterminado es 450px"
+
+msgctxt "help:babi.report,report_cell_level:"
+msgid "Start cell level that not has indentation"
+msgstr "Nivel inicial de las celdas sin sangría"
+
+msgctxt "model:babi.action.dashboard,name:"
+msgid "Action Act Dashboard"
+msgstr "Acción de tablero"
+
+msgctxt "model:babi.configuration,name:"
+msgid "Business Intelligence Configuration"
+msgstr "Configuración Business Intelligence"
+
+msgctxt "model:babi.dashboard,name:"
+msgid "Dashboard"
+msgstr "Tablero"
+
+msgctxt "model:babi.dashboard.item,name:"
+msgid "Dashboard Item"
+msgstr "Elemento del tablero"
+
+msgctxt "model:babi.dimension,name:"
+msgid "Dimension"
+msgstr "Dimensión"
+
+msgctxt "model:babi.dimension.column,name:"
+msgid "Column Dimension"
+msgstr "Dimensión de columna"
+
+msgctxt "model:babi.expression,name:"
+msgid "Expression"
+msgstr "Expresión"
+
+msgctxt "model:babi.field,name:"
+msgid "BABI Field"
+msgstr "Campo BABI"
+
+msgctxt "model:babi.filter,name:"
+msgid "Filter"
+msgstr "Filtro"
+
+msgctxt "model:babi.filter.parameter,name:"
+msgid "Filter Parameter"
+msgstr "Parámetro del filtro"
+
+msgctxt "model:babi.measure,name:"
+msgid "Measure"
+msgstr "Medida"
+
+msgctxt "model:babi.order,name:"
+msgid "Order"
+msgstr "Orden"
+
+msgctxt "model:babi.pivot,name:"
+msgid "Pivot Table"
+msgstr "Tabla dinámica"
+
+msgctxt "model:babi.pivot.column_dimension,name:"
+msgid "Pivot Column Dimension"
+msgstr "Dimensión de columna de la tabla dinámica"
+
+msgctxt "model:babi.pivot.measure,name:"
+msgid "Pivot Measure"
+msgstr "Medida de la tabla dinámica"
+
+msgctxt "model:babi.pivot.order,name:"
+msgid "Pivot Order"
+msgstr "Orden tabla dinámica"
+
+msgctxt "model:babi.pivot.property,name:"
+msgid "Pivot Property"
+msgstr "Propiedad de la tabla dinámica"
+
+msgctxt "model:babi.pivot.row_dimension,name:"
+msgid "Pivot Row Dimension"
+msgstr "Dimensión de fila de la tabla dinámica"
+
+msgctxt "model:babi.report,name:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "model:babi.table,name:"
+msgid "BABI Table"
+msgstr "Tabla BABI"
+
+msgctxt "model:babi.table-res.group,name:"
+msgid "BABI Table Group"
+msgstr "Grupo de tablas BABI"
+
+msgctxt "model:babi.table-res.user,name:"
+msgid "BABI Table User"
+msgstr "Usuario de la tabla BABI"
+
+msgctxt "model:babi.table.cluster,name:"
+msgid "BABI Table Cluster"
+msgstr "Clúster de tablas BABI"
+
+msgctxt "model:babi.table.dependency,name:"
+msgid "BABI Table Dependency"
+msgstr "Dependencia de la tabla BABI"
+
+msgctxt "model:babi.table.parameters,name:"
+msgid "Table Parameters"
+msgstr "Parámetros de la tabla"
+
+msgctxt "model:babi.table.parametrize.start,string:"
+msgid "Babi Table Parametrize Start"
+msgstr "Inicio de la parametrización de la tabla de Babi"
+
+msgctxt "model:babi.table.query_parameter,name:"
+msgid "Table Query Parameter"
+msgstr "Parámetro de consultas"
+
+msgctxt "model:babi.test,name:"
+msgid "Test BABI Model"
+msgstr "Modelo de pruebas babi"
+
+msgctxt "model:babi.voyager.open_session,string:"
+msgid "Babi Voyager Open Session"
+msgstr "Apertura de sesión de BABI en Voyager"
+
+msgctxt "model:babi.warning,name:"
+msgid "BABI Warning"
+msgstr "Aviso BABI"
+
+msgctxt "model:babi.widget,name:"
+msgid "Widget"
+msgstr "Gráfico"
+
+msgctxt "model:babi.widget.parameter,name:"
+msgid "Widget Parameter"
+msgstr "Parámetro del gráfico"
+
+msgctxt "model:ir.action,name:act_babi_open_voyager"
+msgid "Pivot Tables"
+msgstr "Tablas dinámicas"
+
+msgctxt "model:ir.action,name:act_babi_voyager_url"
+msgid "Pivot Tables"
+msgstr "Tablas dinámicas"
+
+msgctxt "model:ir.ui.menu,name:menu_babi_open_voyager"
+msgid "Pivot Tables"
+msgstr "Tablas dinámicas"
+
+msgctxt "model:www.index.pivot,name:"
+msgid "Index"
+msgstr "Índice"
+
+msgctxt "model:www.index.pivot.null,name:"
+msgid "Index Null"
+msgstr "Índice Null"
+
+msgctxt "model:www.layout.pivot,name:"
+msgid "Layout"
+msgstr "Disposición"
+
+msgctxt "model:www.pivot_header,name:"
+msgid "Pivot Header"
+msgstr "Cabecera de la tabla dinámica"
+
+msgctxt "model:www.pivot_header.axis,name:"
+msgid "Pivot Header Axis"
+msgstr "Eje del encabezado de la tabla dinámica"
+
+msgctxt "model:www.pivot_header.level_field,name:"
+msgid "Pivot Header"
+msgstr "Cabecera de la tabla dinámica"
+
+msgctxt "model:www.pivot_header.measure,name:"
+msgid "Pivot Header Measure"
+msgstr "Medida de encabezado de tabla dinámica"
+
+msgctxt "model:www.pivot_header.order,name:"
+msgid "Pivot Header Component"
+msgstr "Componente de encabezado de tabla dinámica"
+
+msgctxt "model:www.pivot_header.remove_field,name:"
+msgid "Pivot Header"
+msgstr "Cabecera de la tabla dinámica"
+
+msgctxt "model:www.pivot_header.selection,name:"
+msgid "Pivot Header Selection"
+msgstr "Selección de encabezado de la tabla dinámica"
+
+msgctxt "model:www.pivot_header.selection.add_field,name:"
+msgid "Pivot Header Selection Add Field"
+msgstr "Selección de cabeceras de la tabla dinámica - Añadir un campo"
+
+msgctxt "model:www.pivot_header.selection.close_field,name:"
+msgid "Pivot Header Selection Close Field"
+msgstr "Selección de cabeceras de la tabla dinámica - Cerrar el campo"
+
+msgctxt "model:www.pivot_table,name:"
+msgid "Pivot Table"
+msgstr "Tabla dinámica"
+
+msgctxt "selection:babi.field,table_type:"
+msgid "Query"
+msgstr "Consulta"
+
+msgctxt "selection:babi.internal.measure,aggregate:"
+msgid "Average"
+msgstr "Media"
+
+msgctxt "selection:babi.internal.measure,aggregate:"
+msgid "Count"
+msgstr "Contador"
+
+msgctxt "selection:babi.internal.measure,aggregate:"
+msgid "Max"
+msgstr "Máximo"
+
+msgctxt "selection:babi.internal.measure,aggregate:"
+msgid "Min"
+msgstr "Mínimo"
+
+msgctxt "selection:babi.internal.measure,aggregate:"
+msgid "Sum"
+msgstr "Suma"
+
+msgctxt "selection:babi.internal.measure,ttype:"
+msgid "Boolean"
+msgstr "Booleano"
+
+msgctxt "selection:babi.internal.measure,ttype:"
+msgid "Char"
+msgstr "Texto"
+
+msgctxt "selection:babi.internal.measure,ttype:"
+msgid "Date"
+msgstr "Fecha"
+
+msgctxt "selection:babi.internal.measure,ttype:"
+msgid "Date & Time"
+msgstr "Fecha y hora"
+
+msgctxt "selection:babi.internal.measure,ttype:"
+msgid "Float"
+msgstr "Número de coma flotante"
+
+msgctxt "selection:babi.internal.measure,ttype:"
+msgid "Integer"
+msgstr "Entero"
+
+msgctxt "selection:babi.internal.measure,ttype:"
+msgid "Many To One"
+msgstr "Muchos a uno"
+
+msgctxt "selection:babi.internal.measure,ttype:"
+msgid "Numeric"
+msgstr "Numérico"
+
+msgctxt "selection:babi.measure,aggregate:"
+msgid "Average"
+msgstr "Media"
+
+msgctxt "selection:babi.measure,aggregate:"
+msgid "Count"
+msgstr "Contador"
+
+msgctxt "selection:babi.measure,aggregate:"
+msgid "Max"
+msgstr "Máximo"
+
+msgctxt "selection:babi.measure,aggregate:"
+msgid "Min"
+msgstr "Mínimo"
+
+msgctxt "selection:babi.measure,aggregate:"
+msgid "Sum"
+msgstr "Suma"
+
+msgctxt "selection:babi.open_chart.start,graph_type:"
+msgid "Line"
+msgstr "Línea"
+
+msgctxt "selection:babi.open_chart.start,graph_type:"
+msgid "Pie"
+msgstr "Circular"
+
+msgctxt "selection:babi.open_chart.start,graph_type:"
+msgid "Report"
+msgstr "Informe"
+
+msgctxt "selection:babi.open_chart.start,graph_type_report:"
+msgid "Excel"
+msgstr "Excel"
+
+msgctxt "selection:babi.open_chart.start,graph_type_report:"
+msgid "HTML"
+msgstr "HTML"
+
+msgctxt "selection:babi.open_chart.start,graph_type_report:"
+msgid "PDF"
+msgstr "PDF"
+
+msgctxt "selection:babi.order,order:"
+msgid "Ascending"
+msgstr "Ascendente"
+
+msgctxt "selection:babi.order,order:"
+msgid "Descending"
+msgstr "Descendente"
+
+msgctxt "selection:babi.report.execution,state:"
+msgid "Calculated"
+msgstr "Cálculo"
+
+msgctxt "selection:babi.report.execution,state:"
+msgid "Failed"
+msgstr "Fallado"
+
+msgctxt "selection:babi.report.execution,state:"
+msgid "Pending"
+msgstr "Pendiente"
+
+msgctxt "selection:babi.report.execution,state:"
+msgid "Timeout"
+msgstr "Tiempo de espera"
+
+msgctxt "selection:babi.report.execution.open.select,view_type:"
+msgid "List"
+msgstr "Lista"
+
+msgctxt "selection:babi.table,type:"
+msgid "Query"
+msgstr "Consulta"
+
+msgctxt "selection:ir.ui.menu,babi_type:"
+msgid "List"
+msgstr "Lista"
+
+msgctxt "selection:ir.ui.menu,babi_type:"
+msgid "Wizard"
+msgstr "Asistente"
+
+msgctxt "wizard_button:babi.clean_executions,start,end:"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "wizard_button:babi.open_chart,start,end:"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "wizard_button:babi.open_chart,start,open_:"
+msgid "Open"
+msgstr "Abierto"
+
+msgctxt "wizard_button:babi.open_chart,start,print_:"
+msgid "Print"
+msgstr "Imprimir"
+
+msgctxt "wizard_button:babi.report.execution.open,filtered,create_execution:"
+msgid "Open"
+msgstr "Abierto"
+
+msgctxt "wizard_button:babi.report.execution.open,filtered,end:"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "wizard_button:babi.report.execution.open,select,end:"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "wizard_button:babi.report.execution.open,select,open_view:"
+msgid "Open"
+msgstr "Abierto"
+
+msgctxt "wizard_button:babi.report.execution.open,update_start,end:"
+msgid "Cancel"
+msgstr "Cancelar"
