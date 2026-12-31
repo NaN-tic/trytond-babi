@@ -1163,8 +1163,9 @@ class Table(DeactivableMixin, ModelSQL, ModelView):
              <head>
              <meta charset="utf-8">
              <style>
+             :root { color-scheme: light dark; }
              table, th, td {
-                border: 1px solid black;
+                border: 1px solid currentColor;
                 border-collapse: collapse;
                 padding: 5px;
              }
