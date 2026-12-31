@@ -24,7 +24,7 @@ contains the full copyright notices and license terms. -->
     <field name="ignored_by"/>
     <notebook colspan="6">
         <page name="preview">
-            <field name="preview" colspan="4" height="450" widget="document"/>
+            <field name="preview" colspan="4" height="450" widget="document" inherit_theme="1"/>
         </page>
         <page name="description">
             <field name="description" colspan="4" height="450"/>
