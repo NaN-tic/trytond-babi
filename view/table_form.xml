@@ -29,7 +29,7 @@
             <field name="fields_" colspan="4" height="550"/>
         </page>
         <page name="preview">
-            <field name="preview" colspan="4" widget="document" height="550"/>
+            <field name="preview" colspan="4" widget="document" inherit_theme="1" height="550"/>
         </page>
         <page name="crons">
             <field name="crons" colspan="4"/>
